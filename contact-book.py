@@ -15,7 +15,7 @@ def ver_contatos(contato, indice, nome, info):
         print(f"{indice}. Nome: {nome}, Telefone: {info['telefone']}, Email: {info['email']}")
     return
 
-def atualizar_contato(indice, contato):
+def atualizar_contato(indice, contato, nome_atual='', telefone='', email=''):
     nomes = list(contato.keys())
     if 0 < indice <= len(nomes):
         nome_atual = nomes[indice - 1]
